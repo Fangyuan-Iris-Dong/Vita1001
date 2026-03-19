@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VITA1001 Modern Pharma — Podcast</title>
+  <meta name="description" content="VITA1001 Modern Pharma — conversations across the drug development process and the people behind it." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+<script>
+// Auto-append version query to CSS & JS to avoid cache
+(function(){
+  const ver = Date.now().toString();
+  document.querySelectorAll('link[rel="stylesheet"]').forEach(el=>{
+    if(el.href){
+      el.href = el.href.split('?')[0] + '?v=' + ver;
+    }
+  });
+  document.querySelectorAll('script[src]').forEach(el=>{
+    el.src = el.src.split('?')[0] + '?v=' + ver;
+  });
+})();
+</script>
+
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="brand">
+      <img src="assets/vita1001_logo.png" alt="VITA1001 logo" class="logo" />
+      <span class="brand-text">VITA1001 Modern Pharma</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#episodes">Episodes</a>
+      <a href="#subscribe">Join us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    <button class="lang-toggle" type="button" aria-label="Toggle language">EN / 中文</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="section hero">
+    <div class="container narrow">
+      <p class="eyebrow">
+        <span class="lang lang-en">A podcast featuring modern pharma career journeys</span>
+        <span class="lang lang-zh">一档围绕现代制药行业职业旅程的播客</span>
+      </p>
+      <h1>
+        <span class="lang lang-en">Stories from the drug development world — from discovery to market.</span>
+        <span class="lang lang-zh">从早期发现到市场准入，讲述每一款药物背后的真实故事。</span>
+      </h1>
+      <p class="lead">
+        <span class="lang lang-en">
+          VITA1001 Modern Pharma sits down with scientists, clinicians, CMC and QA/QC professionals,
+          project managers and more to explore how medicines move from idea to patient — and the people behind every step.
+        </span>
+        <span class="lang lang-zh">
+          在 VITA1001 Modern Pharma，我们邀请科研、临床、CMC、QA/QC、项目管理等不同角色的嘉宾，
+          一起聊聊一款药物如何从「概念」一路走到患者身边，以及这条路上真实的人和抉择。
+        </span>
+      </p>
+      <div class="hero-actions icon-row">
+        <a class="icon-btn" href="https://podcasts.apple.com/us/podcast/vita1001-modern-pharma/id1749690729" target="_blank" rel="noopener" aria-label="Listen on Apple Podcasts">
+          <img src="assets/icon_apple.png" alt="Apple Podcasts">
+        </a>
+        <a class="icon-btn" href="https://open.spotify.com/show/3apr3LdooPxfRLiuXrymzw" target="_blank" rel="noopener" aria-label="Listen on Spotify">
+          <img src="assets/icon_spotify.png" alt="Spotify">
+        </a>
+        <a class="icon-btn" href="https://www.xiaoyuzhoufm.com/podcast/66243f4ded3fd4d8ef79b84e" target="_blank" rel="noopener" aria-label="Listen on 小宇宙">
+          <img src="assets/icon_xiaoyu.png" alt="小宇宙">
+        </a>
+        <a class="icon-btn" href="https://space.bilibili.com/2139946215/upload/video" target="_blank" rel="noopener" aria-label="Watch on Bilibili">
+          <img src="assets/icon_bili.png" alt="Bilibili">
+        </a>
+        <a class="icon-btn" href="https://www.youtube.com/@VITA1001_Modern_Pharma" target="_blank" rel="noopener" aria-label="Watch on YouTube">
+          <img src="assets/icon_youtube.png" alt="YouTube">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Listen section with embedded players -->
+  <section class="section alt listen" id="listen">
+    <div class="container narrow">
+      <h2>
+        <span class="lang lang-en">Listen now</span>
+        <span class="lang lang-zh">现在开始收听</span>
+      </h2>
+      <div class="listen-grid">
+        <div class="listen-card">
+          <h3>哔哩哔哩 Bilibili</h3>
+          <iframe class="player"
+            src="https://player.bilibili.com/player.html?bvid=BV16QytB4ExA&autoplay=0"
+            scrolling="no" border="0" frameborder="0" framespacing="0" allowfullscreen="true">
+          </iframe>
+        </div>
+        <div class="listen-card">
+          <h3>Spotify</h3>
+          <iframe class="player"
+            src="https://open.spotify.com/embed/show/3apr3LdooPxfRLiuXrymzw"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Episodes grid -->
+  <section class="section" id="episodes">
+    <div class="container narrow">
+      <h2>
+        <span class="lang lang-en">Latest Episodes</span>
+        <span class="lang lang-zh">最新节目</span>
+      </h2>
+      <div id="episode-list" class="episode-list grid-episodes">
+        <div class="episode-card loading">Loading episodes from RSS…</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container narrow">
+      <h2>
+        <span class="lang lang-en">About VITA1001 Modern Pharma</span>
+        <span class="lang lang-zh">关于 VITA1001 Modern Pharma</span>
+      </h2>
+      <p>
+        <span class="lang lang-en">
+          When people think of pharmaceutical companies, they often picture only the R&amp;D lab.
+          In reality, bringing a therapy to patients involves a whole ecosystem: discovery scientists, analytical and
+          CMC teams, clinical operations, manufacturing, regulatory affairs, marketing, and beyond.
+        </span>
+        <span class="lang lang-zh">
+          说到制药公司，大家第一反应往往是「研发实验室」。但真正把一款疗法送到患者手中，需要的是一个完整的生态系统：
+          发现阶段的科学家、分析与 CMC 团队、临床运营、生产、注册法规、市场等。
+        </span>
+      </p>
+      <p>
+        <span class="lang lang-en">
+          VITA1001 Modern Pharma explores that ecosystem through long-form conversations. Each episode invites a guest
+          from a different part of the value chain to share their career journey, day-to-day work, and lessons learned
+          from real projects — including the messy decisions, trade-offs, and breakthroughs along the way.
+        </span>
+        <span class="lang lang-zh">
+          VITA1001 Modern Pharma 通过长对话的形式去拆解这个生态系统。
+          每一期都会邀请处在不同环节的嘉宾，一起聊他们的职业路径、日常工作，以及项目中真实发生过的困难与突破。
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section class="section alt" id="subscribe">
+    <div class="container narrow">
+      <h2>
+        <span class="lang lang-en">Join VITA1001 community</span>
+        <span class="lang lang-zh">加入 VITA1001 社群</span>
+      </h2>
+      <p class="section-intro">
+        <span class="lang lang-en">
+          Leave your email to receive occasional updates on new episodes, behind-the-scenes notes,
+          and curated links on CMC, QA/QC, and modern pharma careers. No spam, ever.
+        </span>
+        <span class="lang lang-zh">
+          留下邮箱，你会不定期收到新节目更新、幕后花絮，以及与 CMC、QA/QC 和现代制药职业相关的精选内容。不会骚扰你。
+        </span>
+      </p>
+      <form class="subscribe-form" method="post" action="https://formspree.io/f/mblnkrgq">
+        <!-- TODO: Replace action URL with your own Formspree endpoint -->
+        <label class="sr-only" for="email">Email address</label>
+        <div class="subscribe-row">
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+          <button type="submit" class="btn primary">Join us</button>
+        </div>
+        <p class="subscribe-note">
+          <span class="lang lang-en">
+            By subscribing, you agree that we may contact you by email about podcast content and related updates.
+          </span>
+          <span class="lang lang-zh">
+            点击「Join us」，即表示你同意我们通过邮件向你发送播客内容及相关更新。
+          </span>
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section alt" id="contact">
+    <div class="container narrow">
+      <h2>
+        <span class="lang lang-en">Contact</span>
+        <span class="lang lang-zh">联系与反馈</span>
+      </h2>
+      <p>
+        <span class="lang lang-en">Have a story idea, guest suggestion, or feedback on the show?</span>
+        <span class="lang lang-zh">如果你有选题想法、嘉宾推荐，或对节目的任何反馈，欢迎告诉我们。</span>
+      </p>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:vita1001.podcast@gmail.com">vita1001.podcast@gmail.com</a></li>
+        <li><strong>WeChat:</strong> VITA1001 Modern Pharma</li>
+        <li><strong>RedNote:</strong> VITA1001 Modern Pharma</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container narrow footer-inner">
+    <span>© 2025 VITA1001 Modern Pharma</span>
+    <span class="footer-right">Built with ❤️ · RSS auto-update · Human friendly</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
